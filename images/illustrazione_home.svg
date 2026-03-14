@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" fill="none">
+  <defs>
+    <!-- Filtri acquerello -->
+    <filter id="wc1" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04 0.06" numOctaves="4" seed="2" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="6" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="wc2" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.05 0.07" numOctaves="3" seed="8" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="blur1">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
+    <filter id="blur2">
+      <feGaussianBlur stdDeviation="1.5"/>
+    </filter>
+
+    <!-- Palette pastello MAV -->
+    <!-- navy #2c4a6e, ocean #5b8fbf, sky #a8d4e6, seafoam #b2dbd4, sand #f5efe6, peach #f5ddd0, accent #e8a97e -->
+  </defs>
+
+  <!-- MARE — onde acquerello -->
+  <ellipse cx="350" cy="360" rx="420" ry="90" fill="#a8d4e6" opacity="0.25" filter="url(#wc1)"/>
+  <ellipse cx="350" cy="380" rx="380" ry="70" fill="#5b8fbf" opacity="0.18" filter="url(#wc2)"/>
+  <path d="M0 340 Q80 320 160 338 Q240 356 320 335 Q400 314 480 336 Q560 358 640 336 Q680 326 700 330 L700 420 L0 420Z" fill="#a8d4e6" opacity="0.35"/>
+  <path d="M0 360 Q90 345 180 362 Q270 379 360 358 Q450 337 540 360 Q620 378 700 355 L700 420 L0 420Z" fill="#5b8fbf" opacity="0.22"/>
+  <path d="M0 385 Q100 372 200 386 Q300 400 400 382 Q500 364 600 385 Q660 396 700 382 L700 420 L0 420Z" fill="#2c4a6e" opacity="0.15"/>
+
+  <!-- BARCA — scafo acquerello -->
+  <path d="M230 290 Q280 260 350 258 Q420 256 470 290 Q490 300 480 315 Q420 330 350 332 Q280 334 220 315 Q210 305 230 290Z"
+        fill="#f5efe6" opacity="0.85" filter="url(#wc1)"/>
+  <path d="M230 290 Q280 262 350 260 Q420 258 470 290 Q488 302 478 316 Q418 331 350 333 Q282 335 222 316 Q212 303 230 290Z"
+        fill="none" stroke="#5b8fbf" stroke-width="2" opacity="0.5"/>
+  <!-- fiancata barca -->
+  <path d="M225 308 Q350 325 475 308" stroke="#a8d4e6" stroke-width="1.5" opacity="0.6" fill="none"/>
+
+  <!-- VELA -->
+  <path d="M350 260 L350 160 Q400 190 430 240 Q400 265 350 270Z"
+        fill="#a8d4e6" opacity="0.55" filter="url(#wc2)"/>
+  <path d="M350 260 L350 155 Q305 185 290 235 Q315 258 350 265Z"
+        fill="#b2dbd4" opacity="0.45" filter="url(#wc1)"/>
+  <line x1="350" y1="150" x2="350" y2="300" stroke="#2c4a6e" stroke-width="1.5" opacity="0.4"/>
+
+  <!-- FIGURA 1 — volontario in piedi che tende la mano -->
+  <!-- corpo -->
+  <ellipse cx="295" cy="248" rx="10" ry="14" fill="#e8a97e" opacity="0.8" filter="url(#wc2)"/>
+  <!-- testa -->
+  <circle cx="295" cy="228" r="11" fill="#f5ddd0" opacity="0.85" filter="url(#wc1)"/>
+  <!-- capelli -->
+  <ellipse cx="295" cy="222" rx="11" ry="7" fill="#5b8fbf" opacity="0.5" filter="url(#wc2)"/>
+  <!-- braccio teso -->
+  <path d="M305 240 Q330 232 340 228" stroke="#e8a97e" stroke-width="5" stroke-linecap="round" opacity="0.75" fill="none" filter="url(#wc1)"/>
+  <!-- gilet volontario -->
+  <path d="M285 242 Q295 236 305 242 L308 266 Q295 270 282 266Z"
+        fill="#5b8fbf" opacity="0.6" filter="url(#wc2)"/>
+
+  <!-- FIGURA 2 — persona soccorsa che alza le braccia -->
+  <circle cx="400" cy="272" r="9" fill="#f5ddd0" opacity="0.82" filter="url(#wc1)"/>
+  <ellipse cx="400" cy="286" rx="8" ry="11" fill="#e8c4a8" opacity="0.7" filter="url(#wc2)"/>
+  <!-- braccia alzate -->
+  <path d="M392 278 Q382 265 378 258" stroke="#e8a97e" stroke-width="4.5" stroke-linecap="round" opacity="0.7" fill="none"/>
+  <path d="M408 278 Q418 265 422 258" stroke="#e8a97e" stroke-width="4.5" stroke-linecap="round" opacity="0.7" fill="none"/>
+
+  <!-- FIGURA 3 — bambino accovacciato -->
+  <circle cx="440" cy="286" r="7" fill="#f5ddd0" opacity="0.8" filter="url(#wc1)"/>
+  <ellipse cx="440" cy="298" rx="6" ry="8" fill="#b2dbd4" opacity="0.65" filter="url(#wc2)"/>
+
+  <!-- FIGURA 4 — seconda volontaria -->
+  <circle cx="320" cy="280" r="10" fill="#f5ddd0" opacity="0.82" filter="url(#wc1)"/>
+  <ellipse cx="320" cy="294" rx="9" ry="12" fill="#e07b8a" opacity="0.45" filter="url(#wc2)"/>
+  <ellipse cx="320" cy="276" rx="10" ry="6" fill="#a8d4e6" opacity="0.45"/>
+  <!-- braccio che aiuta -->
+  <path d="M329 288 Q345 282 355 280" stroke="#f5ddd0" stroke-width="4" stroke-linecap="round" opacity="0.7" fill="none"/>
+
+  <!-- MACCHIE ACQUERELLO decorative -->
+  <ellipse cx="120" cy="200" rx="55" ry="38" fill="#a8d4e6" opacity="0.12" filter="url(#blur1)"/>
+  <ellipse cx="580" cy="180" rx="65" ry="42" fill="#b2dbd4" opacity="0.14" filter="url(#blur1)"/>
+  <ellipse cx="350" cy="100" rx="80" ry="45" fill="#f5ddd0" opacity="0.18" filter="url(#blur1)"/>
+  <ellipse cx="160" cy="320" rx="40" ry="25" fill="#5b8fbf" opacity="0.1" filter="url(#blur2)"/>
+  <ellipse cx="560" cy="310" rx="45" ry="28" fill="#a8d4e6" opacity="0.12" filter="url(#blur2)"/>
+
+  <!-- GABBIANI acquerello -->
+  <path d="M150 140 Q158 134 166 140" stroke="#5b8fbf" stroke-width="1.8" fill="none" opacity="0.5" stroke-linecap="round"/>
+  <path d="M155 147 Q163 141 171 147" stroke="#5b8fbf" stroke-width="1.5" fill="none" opacity="0.35"/>
+  <path d="M530 120 Q539 113 548 120" stroke="#a8d4e6" stroke-width="1.8" fill="none" opacity="0.5" stroke-linecap="round"/>
+  <path d="M548 130 Q557 123 566 130" stroke="#a8d4e6" stroke-width="1.5" fill="none" opacity="0.35"/>
+
+  <!-- SOLE pastello in alto -->
+  <circle cx="580" cy="80" r="42" fill="#f5efe6" opacity="0.4" filter="url(#blur1)"/>
+  <circle cx="580" cy="80" r="28" fill="#f5ddd0" opacity="0.5" filter="url(#wc1)"/>
+
+  <!-- Spruzzi d'acqua -->
+  <path d="M200 360 Q205 352 210 360" stroke="#a8d4e6" stroke-width="1.5" fill="none" opacity="0.5"/>
+  <path d="M480 355 Q485 347 490 355" stroke="#a8d4e6" stroke-width="1.5" fill="none" opacity="0.5"/>
+</svg>

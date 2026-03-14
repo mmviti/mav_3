@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 400" fill="none">
+  <defs>
+    <filter id="wc1" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04 0.05" numOctaves="4" seed="5" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="7" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="wc2" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.06 0.04" numOctaves="3" seed="12" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="blur1"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="blur2"><feGaussianBlur stdDeviation="1.8"/></filter>
+  </defs>
+
+  <!-- SFONDO — campo / tenda -->
+  <!-- cielo pastello -->
+  <rect width="700" height="400" fill="#fdfbf8" opacity="0"/>
+  <ellipse cx="350" cy="60" rx="350" ry="120" fill="#d6ecf5" opacity="0.3" filter="url(#blur1)"/>
+
+  <!-- TERRA acquerello -->
+  <path d="M0 310 Q175 295 350 308 Q525 321 700 305 L700 400 L0 400Z"
+        fill="#e8c9a0" opacity="0.35" filter="url(#wc1)"/>
+  <path d="M0 330 Q200 318 400 328 Q550 336 700 322 L700 400 L0 400Z"
+        fill="#ddb882" opacity="0.25"/>
+
+  <!-- TENDA 1 — grande, centro sinistra -->
+  <path d="M80 300 L160 210 L240 300Z" fill="#a8d4e6" opacity="0.55" filter="url(#wc1)"/>
+  <path d="M80 300 L160 210 L240 300Z" fill="none" stroke="#5b8fbf" stroke-width="1.5" opacity="0.4"/>
+  <path d="M140 300 L160 210 L180 300Z" fill="#5b8fbf" opacity="0.2" filter="url(#wc2)"/>
+  <!-- ingresso tenda -->
+  <path d="M148 300 Q160 280 172 300" fill="#2c4a6e" opacity="0.2"/>
+
+  <!-- TENDA 2 — destra -->
+  <path d="M450 305 L530 215 L610 305Z" fill="#b2dbd4" opacity="0.5" filter="url(#wc2)"/>
+  <path d="M450 305 L530 215 L610 305Z" fill="none" stroke="#5b8fbf" stroke-width="1.5" opacity="0.35"/>
+  <path d="M512 305 L530 215 L548 305Z" fill="#5b8fbf" opacity="0.18" filter="url(#wc1)"/>
+  <path d="M520 305 Q530 285 540 305" fill="#2c4a6e" opacity="0.18"/>
+
+  <!-- TENDA 3 — piccola, sfondo destra -->
+  <path d="M580 308 Q630 255 680 308Z" fill="#f5ddd0" opacity="0.5" filter="url(#wc1)"/>
+  <path d="M594 308 Q630 255 666 308Z" fill="none" stroke="#e8a97e" stroke-width="1" opacity="0.4"/>
+
+  <!-- TENDA 4 — piccola, sfondo sinistra -->
+  <path d="M20 315 Q60 270 100 315Z" fill="#f0e6f0" opacity="0.5" filter="url(#wc2)"/>
+
+  <!-- FIGURA 1 — volontario che porge pacco/scatola, sinistra -->
+  <!-- gambe -->
+  <path d="M258 310 L254 345 M270 310 L274 345" stroke="#7a8fa6" stroke-width="5" stroke-linecap="round" opacity="0.7" fill="none"/>
+  <!-- corpo/gilet -->
+  <path d="M248 278 Q264 268 278 278 L280 312 Q264 318 248 312Z"
+        fill="#5b8fbf" opacity="0.65" filter="url(#wc1)"/>
+  <!-- testa -->
+  <circle cx="264" cy="262" r="12" fill="#f5ddd0" opacity="0.88" filter="url(#wc2)"/>
+  <!-- capelli -->
+  <ellipse cx="264" cy="255" rx="12" ry="8" fill="#a8d4e6" opacity="0.55"/>
+  <!-- braccia che portano scatola -->
+  <path d="M248 290 Q238 296 228 298 L228 310 Q248 310 248 298" fill="#e8a97e" opacity="0.55" filter="url(#wc1)"/>
+  <path d="M278 290 Q288 296 298 298 L298 310 Q278 310 278 298" fill="#e8a97e" opacity="0.55"/>
+  <!-- scatola -->
+  <rect x="228" y="295" width="70" height="22" rx="3" fill="#f5efe6" opacity="0.8" filter="url(#wc2)"/>
+  <rect x="228" y="295" width="70" height="22" rx="3" fill="none" stroke="#e8a97e" stroke-width="1.5" opacity="0.5"/>
+  <line x1="263" y1="295" x2="263" y2="317" stroke="#e8a97e" stroke-width="1" opacity="0.4"/>
+
+  <!-- FIGURA 2 — donna con bambino in braccio, centro -->
+  <!-- gambe -->
+  <path d="M345 312 L342 348 M358 312 L361 348" stroke="#7a8fa6" stroke-width="5" stroke-linecap="round" opacity="0.6" fill="none"/>
+  <!-- corpo -->
+  <path d="M335 278 Q351 268 365 278 L367 314 Q351 320 335 314Z"
+        fill="#e07b8a" opacity="0.4" filter="url(#wc2)"/>
+  <!-- testa -->
+  <circle cx="351" cy="261" r="13" fill="#f5ddd0" opacity="0.88" filter="url(#wc1)"/>
+  <!-- capelli lunghi -->
+  <ellipse cx="351" cy="254" rx="13" ry="9" fill="#2c4a6e" opacity="0.35"/>
+  <path d="M340 260 Q336 280 340 295" stroke="#2c4a6e" stroke-width="4" fill="none" opacity="0.3" stroke-linecap="round"/>
+  <!-- bambino in braccio -->
+  <circle cx="372" cy="270" r="8" fill="#f5ddd0" opacity="0.85" filter="url(#wc1)"/>
+  <ellipse cx="372" cy="282" rx="6" ry="8" fill="#b2dbd4" opacity="0.6" filter="url(#wc2)"/>
+  <!-- braccio che sorregge -->
+  <path d="M365 280 Q370 274 376 278" stroke="#f5ddd0" stroke-width="5" fill="none" opacity="0.7" stroke-linecap="round"/>
+
+  <!-- FIGURA 3 — ragazzo seduto, riceve borraccia -->
+  <circle cx="430" cy="298" r="10" fill="#f5ddd0" opacity="0.85" filter="url(#wc2)"/>
+  <!-- corpo seduto -->
+  <path d="M422 308 Q430 302 438 308 L440 330 Q430 334 420 330Z"
+        fill="#a8d4e6" opacity="0.55" filter="url(#wc1)"/>
+  <!-- gambe piegate -->
+  <path d="M422 330 Q415 340 418 348" stroke="#7a8fa6" stroke-width="5" stroke-linecap="round" opacity="0.6" fill="none"/>
+  <path d="M438 330 Q445 340 442 348" stroke="#7a8fa6" stroke-width="5" stroke-linecap="round" opacity="0.6" fill="none"/>
+  <!-- braccio teso per ricevere -->
+  <path d="M438 315 Q450 310 458 308" stroke="#e8a97e" stroke-width="4.5" stroke-linecap="round" opacity="0.7" fill="none"/>
+
+  <!-- FIGURA 4 — volontario che porge borraccia -->
+  <path d="M478 312 L474 348 M490 312 L494 348" stroke="#7a8fa6" stroke-width="5" stroke-linecap="round" opacity="0.65" fill="none"/>
+  <path d="M468 278 Q484 268 498 278 L500 314 Q484 320 468 314Z"
+        fill="#5b8fbf" opacity="0.55" filter="url(#wc2)"/>
+  <circle cx="484" cy="262" r="11" fill="#f5ddd0" opacity="0.88" filter="url(#wc1)"/>
+  <ellipse cx="484" cy="256" rx="11" ry="7" fill="#e8a97e" opacity="0.5"/>
+  <!-- braccio con borraccia -->
+  <path d="M468 290 Q458 300 456 310" stroke="#e8a97e" stroke-width="5" stroke-linecap="round" opacity="0.7" fill="none"/>
+  <!-- borraccia -->
+  <rect x="448" y="306" width="10" height="18" rx="3" fill="#b2dbd4" opacity="0.8" filter="url(#wc1)"/>
+
+  <!-- MACCHIE ACQUERELLO decorative -->
+  <ellipse cx="100" cy="150" rx="70" ry="45" fill="#a8d4e6" opacity="0.1" filter="url(#blur1)"/>
+  <ellipse cx="600" cy="140" rx="65" ry="40" fill="#b2dbd4" opacity="0.12" filter="url(#blur1)"/>
+  <ellipse cx="350" cy="80" rx="90" ry="50" fill="#f5ddd0" opacity="0.2" filter="url(#blur1)"/>
+  <ellipse cx="200" cy="280" rx="35" ry="22" fill="#5b8fbf" opacity="0.08" filter="url(#blur2)"/>
+
+  <!-- sole -->
+  <circle cx="620" cy="70" r="45" fill="#f5efe6" opacity="0.45" filter="url(#blur1)"/>
+  <circle cx="620" cy="70" r="28" fill="#f5ddd0" opacity="0.5" filter="url(#wc2)"/>
+
+  <!-- nuvole pastello -->
+  <ellipse cx="160" cy="100" rx="60" ry="22" fill="#d6ecf5" opacity="0.55" filter="url(#wc1)"/>
+  <ellipse cx="195" cy="93" rx="40" ry="18" fill="#d6ecf5" opacity="0.5" filter="url(#wc2)"/>
+  <ellipse cx="130" cy="96" rx="35" ry="16" fill="#d6ecf5" opacity="0.45"/>
+</svg>

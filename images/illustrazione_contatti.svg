@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 380" fill="none">
+  <defs>
+    <filter id="wc1" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.04 0.06" numOctaves="4" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="6" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="wc2" x="-20%" y="-20%" width="140%" height="140%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.055 0.04" numOctaves="3" seed="3" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="5" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="blur1"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="blur2"><feGaussianBlur stdDeviation="1.8"/></filter>
+  </defs>
+
+  <!-- Sfondo cielo/orizzonte pastello -->
+  <ellipse cx="350" cy="80" rx="380" ry="130" fill="#d6ecf5" opacity="0.28" filter="url(#blur1)"/>
+
+  <!-- MARE / riva -->
+  <path d="M0 305 Q120 290 240 302 Q360 314 480 298 Q580 285 700 300 L700 380 L0 380Z"
+        fill="#a8d4e6" opacity="0.30" filter="url(#wc1)"/>
+  <path d="M0 325 Q130 312 260 324 Q390 336 520 318 Q610 306 700 320 L700 380 L0 380Z"
+        fill="#5b8fbf" opacity="0.20"/>
+  <path d="M0 348 Q150 338 300 348 Q450 358 600 344 Q660 338 700 344 L700 380 L0 380Z"
+        fill="#2c4a6e" opacity="0.12"/>
+
+  <!-- TERRA / spiaggia -->
+  <path d="M0 308 Q200 298 350 310 Q500 322 700 306 L700 380 L0 380Z"
+        fill="#e8c9a0" opacity="0.22" filter="url(#wc2)"/>
+
+  <!-- CERCHIO / abbraccio centrale — elemento principale -->
+  <!-- Alone morbido intorno al gruppo -->
+  <ellipse cx="350" cy="260" rx="110" ry="75" fill="#f5ddd0" opacity="0.22" filter="url(#blur1)"/>
+
+  <!-- FIGURA CENTRALE — volontario in ginocchio abbraccia bambino -->
+  <!-- bambino -->
+  <circle cx="350" cy="228" r="11" fill="#f5ddd0" opacity="0.88" filter="url(#wc1)"/>
+  <ellipse cx="350" cy="244" rx="9" ry="12" fill="#b2dbd4" opacity="0.65" filter="url(#wc2)"/>
+  <!-- gambine bambino -->
+  <path d="M343 256 L340 282 M357 256 L360 282" stroke="#b2dbd4" stroke-width="5" stroke-linecap="round" opacity="0.6" fill="none"/>
+  <!-- braccine bambino in alto -->
+  <path d="M342 238 Q330 226 326 220" stroke="#f5ddd0" stroke-width="4" stroke-linecap="round" opacity="0.7" fill="none"/>
+  <path d="M358 238 Q370 226 374 220" stroke="#f5ddd0" stroke-width="4" stroke-linecap="round" opacity="0.7" fill="none"/>
+
+  <!-- volontario in ginocchio dietro bambino -->
+  <circle cx="350" cy="206" r="13" fill="#f5ddd0" opacity="0.88" filter="url(#wc2)"/>
+  <!-- capelli -->
+  <ellipse cx="350" cy="199" rx="13" ry="8" fill="#5b8fbf" opacity="0.5" filter="url(#wc1)"/>
+  <!-- torso -->
+  <path d="M337 218 Q350 210 363 218 L365 250 Q350 256 335 250Z"
+        fill="#5b8fbf" opacity="0.58" filter="url(#wc2)"/>
+  <!-- braccia ad abbracciare -->
+  <path d="M337 228 Q322 240 324 256 Q336 262 350 260" stroke="#e8a97e" stroke-width="6" stroke-linecap="round" opacity="0.65" fill="none" filter="url(#wc1)"/>
+  <path d="M363 228 Q378 240 376 256 Q364 262 350 260" stroke="#e8a97e" stroke-width="6" stroke-linecap="round" opacity="0.65" fill="none"/>
+
+  <!-- FIGURA SINISTRA — persona che si avvicina mano tesa -->
+  <!-- gambe -->
+  <path d="M240 310 L236 348 M254 308 L258 348" stroke="#7a8fa6" stroke-width="5" stroke-linecap="round" opacity="0.62" fill="none"/>
+  <!-- corpo -->
+  <path d="M230 272 Q247 262 262 274 L264 312 Q247 318 230 312Z"
+        fill="#e07b8a" opacity="0.42" filter="url(#wc1)"/>
+  <!-- testa -->
+  <circle cx="247" cy="256" r="13" fill="#f5ddd0" opacity="0.88" filter="url(#wc2)"/>
+  <!-- capelli -->
+  <ellipse cx="247" cy="249" rx="13" ry="9" fill="#2c4a6e" opacity="0.38"/>
+  <path d="M236 255 Q232 272 235 288" stroke="#2c4a6e" stroke-width="4" fill="none" opacity="0.28" stroke-linecap="round"/>
+  <!-- braccio teso in avanti -->
+  <path d="M262 282 Q283 276 298 272" stroke="#e8a97e" stroke-width="5" stroke-linecap="round" opacity="0.7" fill="none"/>
+  <!-- mano -->
+  <circle cx="300" cy="271" r="5" fill="#f5ddd0" opacity="0.8"/>
+
+  <!-- FIGURA DESTRA — uomo con bambino sulla spalla -->
+  <!-- gambe -->
+  <path d="M440 310 L436 348 M454 310 L458 348" stroke="#7a8fa6" stroke-width="5" stroke-linecap="round" opacity="0.62" fill="none"/>
+  <!-- corpo -->
+  <path d="M430 274 Q447 264 462 276 L464 312 Q447 318 430 312Z"
+        fill="#a8d4e6" opacity="0.58" filter="url(#wc2)"/>
+  <!-- testa adulto -->
+  <circle cx="447" cy="258" r="12" fill="#f5ddd0" opacity="0.88" filter="url(#wc1)"/>
+  <ellipse cx="447" cy="251" rx="12" ry="8" fill="#e8a97e" opacity="0.5" filter="url(#wc2)"/>
+  <!-- bambino sulla spalla -->
+  <circle cx="465" cy="240" r="9" fill="#f5ddd0" opacity="0.85" filter="url(#wc1)"/>
+  <ellipse cx="465" cy="252" rx="7" ry="9" fill="#f5ddd0" opacity="0.65" filter="url(#wc2)"/>
+  <!-- braccio che regge il bambino -->
+  <path d="M462 270 Q466 258 468 248" stroke="#e8a97e" stroke-width="5" stroke-linecap="round" opacity="0.65" fill="none"/>
+  <!-- braccino bambino che saluta -->
+  <path d="M472 245 Q480 238 484 232" stroke="#f5ddd0" stroke-width="3.5" stroke-linecap="round" opacity="0.7" fill="none"/>
+
+  <!-- FIGURA SFONDO SX — siluette che cammina -->
+  <circle cx="155" cy="278" r="9" fill="#a8d4e6" opacity="0.4" filter="url(#wc1)"/>
+  <ellipse cx="155" cy="292" rx="7" ry="10" fill="#a8d4e6" opacity="0.35" filter="url(#wc2)"/>
+  <path d="M149 302 L146 324 M161 302 L164 324" stroke="#a8d4e6" stroke-width="4" stroke-linecap="round" opacity="0.4" fill="none"/>
+
+  <!-- FIGURA SFONDO DX — siluette -->
+  <circle cx="560" cy="275" r="9" fill="#b2dbd4" opacity="0.4" filter="url(#wc2)"/>
+  <ellipse cx="560" cy="290" rx="7" ry="10" fill="#b2dbd4" opacity="0.35"/>
+  <path d="M554 300 L551 322 M566 300 L569 322" stroke="#b2dbd4" stroke-width="4" stroke-linecap="round" opacity="0.4" fill="none"/>
+
+  <!-- BANDIERA / segno speranza -->
+  <line x1="170" y1="180" x2="170" y2="260" stroke="#5b8fbf" stroke-width="2" opacity="0.35"/>
+  <path d="M170 180 L210 192 L170 204Z" fill="#a8d4e6" opacity="0.5" filter="url(#wc1)"/>
+
+  <!-- MACCHIE ACQUERELLO -->
+  <ellipse cx="90" cy="160" rx="65" ry="40" fill="#a8d4e6" opacity="0.10" filter="url(#blur1)"/>
+  <ellipse cx="620" cy="150" rx="60" ry="38" fill="#b2dbd4" opacity="0.12" filter="url(#blur1)"/>
+  <ellipse cx="350" cy="90" rx="100" ry="55" fill="#f5ddd0" opacity="0.18" filter="url(#blur1)"/>
+  <ellipse cx="280" cy="200" rx="30" ry="20" fill="#5b8fbf" opacity="0.08" filter="url(#blur2)"/>
+  <ellipse cx="500" cy="195" rx="35" ry="22" fill="#e8a97e" opacity="0.10" filter="url(#blur2)"/>
+
+  <!-- sole / luce speranza -->
+  <circle cx="540" cy="65" r="48" fill="#f5efe6" opacity="0.42" filter="url(#blur1)"/>
+  <circle cx="540" cy="65" r="30" fill="#f5ddd0" opacity="0.52" filter="url(#wc2)"/>
+  <!-- raggi sole acquerello -->
+  <path d="M540 30 L542 18" stroke="#f5ddd0" stroke-width="2" opacity="0.4"/>
+  <path d="M568 40 L578 32" stroke="#f5ddd0" stroke-width="2" opacity="0.35"/>
+  <path d="M578 65 L592 65" stroke="#f5ddd0" stroke-width="2" opacity="0.35"/>
+  <path d="M510 40 L500 32" stroke="#f5ddd0" stroke-width="2" opacity="0.35"/>
+
+  <!-- nuvole pastello -->
+  <ellipse cx="180" cy="85" rx="65" ry="22" fill="#d6ecf5" opacity="0.52" filter="url(#wc1)"/>
+  <ellipse cx="210" cy="78" rx="45" ry="18" fill="#d6ecf5" opacity="0.45"/>
+  <ellipse cx="155" cy="80" rx="38" ry="16" fill="#d6ecf5" opacity="0.42"/>
+
+  <!-- gabbiani -->
+  <path d="M400 110 Q408 104 416 110" stroke="#5b8fbf" stroke-width="1.8" fill="none" opacity="0.45" stroke-linecap="round"/>
+  <path d="M418 120 Q426 114 434 120" stroke="#5b8fbf" stroke-width="1.5" fill="none" opacity="0.35"/>
+</svg>
